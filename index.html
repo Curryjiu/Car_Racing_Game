@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trick Racer 3000 - Play in Browser!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Trick Racer 3000</h1>
+        <p class="intro">Think you can handle the ultimate racing challenge? Dodge cars, score big, and avoid epic fails in this totally legit game! 😎</p>
+        <div class="game-section">
+            <canvas id="gameCanvas" width="400" height="600"></canvas>
+            <button id="startButton" class="btn">Start Racing!</button>
+            <p><em>Use arrow keys to move. Sound on for maximum chaos!</em></p>
+            <p>More fun? Try our <a href="index_hacker.html">Hacker Typer Prank</a>!</p>
+        </div>
+        <div class="disclaimer">
+            <p>Warning: This game is 100% fair... or maybe not. 😉</p>
+        </div>
+    </div>
+    <audio id="engineSound" src="car_engine.mp3" preload="auto" loop></audio>
+    <audio id="crashSound" src="crash.mp3" preload="auto"></audio>
+    <audio id="introSound" src="https://www.soundjay.com/buttons/beep-01a.mp3" preload="auto"></audio>
+    <script src="game.js"></script>
+</body>
+</html>
